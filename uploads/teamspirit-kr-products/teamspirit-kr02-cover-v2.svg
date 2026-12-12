@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1254 1254">
+<defs>
+<filter id="blackMark" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  -.2126 -.7152 -.0722 0 1"/></filter>
+<filter id="whiteMark" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -.2126 -.7152 -.0722 0 1"/></filter>
+</defs>
+<image x="0" y="0" width="1254" height="1254" preserveAspectRatio="xMidYMid meet" href="/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.jpg"/>
+<image x="22" y="25" width="108" height="108" preserveAspectRatio="xMidYMid meet" filter="url(#blackMark)" href="/uploads/teamspirit-logo-mark.png"/>
+<text x="24" y="156" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing=".6" fill="#111">TEMSPIRIT-KR</text>
+<image x="720" y="500" width="36" height="36" preserveAspectRatio="xMidYMid meet" filter="url(#whiteMark)" href="/uploads/teamspirit-logo-mark.png"/>
+<image x="1075" y="535" width="30" height="30" preserveAspectRatio="xMidYMid meet" filter="url(#whiteMark)" href="/uploads/teamspirit-logo-mark.png"/>
+</svg>
+
+
