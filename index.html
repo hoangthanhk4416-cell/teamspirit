@@ -263,6 +263,22 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
  .hero.wrap .hero-action{min-height:36px;padding:0 10px;font-size:11px}
  .hero.wrap .dots{bottom:7px}
 }
+
+/* Mobile-only: shorten hero and give the featured product carousel room to breathe. */
+@media(max-width:720px){
+ .hero.wrap{height:clamp(230px,68vw,280px);min-height:0;margin:7px 0 14px}
+ .hero.wrap .hero-slide{background-size:cover;background-position:center center;align-items:flex-end;justify-content:flex-start;padding:0 10px 30px}
+ .hero.wrap .hero-slide:before{background:linear-gradient(180deg,rgba(4,9,8,.08) 0%,rgba(4,9,8,.02) 38%,rgba(4,9,8,.45) 67%,rgba(4,9,8,.88) 100%)}
+ .hero.wrap .hero-copy{width:100%;max-width:520px;margin:0;padding:0;text-align:left;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+ .hero.wrap h1{font-size:16px;line-height:1.08;letter-spacing:-.035em;margin:0 0 5px}
+ .hero.wrap p{display:none}
+ .hero.wrap .hero-actions{justify-content:flex-start;gap:6px}
+ .hero.wrap .hero-action{min-height:32px;padding:0 9px;font-size:10px}
+ .hero.wrap .dots{bottom:6px}
+ .carousel-row.popular{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory;padding-bottom:4px}
+ .carousel-row.popular::-webkit-scrollbar{display:none}
+ .carousel-row.popular .card{flex:0 0 74%;min-width:74%;scroll-snap-align:start}
+}
 </style>
 <link rel="stylesheet" href="/assets/order-flow.css?v=20260724-3"></head>
 <body>
