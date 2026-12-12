@@ -217,6 +217,27 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
  .hero.wrap .dots{bottom:12px}
 }
 
+
+/* Keep copy in the open space above the team, with the full landscape image visible. */
+.hero.wrap{height:max(430px,56.25vw)}
+.hero.wrap .hero-slide{align-items:flex-start;justify-content:center;padding:clamp(18px,2.5vw,36px) 18px;background-size:cover;background-position:center}
+.hero.wrap .hero-slide:before{background:linear-gradient(180deg,rgba(0,0,0,.58) 0%,rgba(0,0,0,.34) 17%,rgba(0,0,0,.05) 42%,transparent 60%)}
+.hero.wrap .hero-copy{width:min(780px,86vw);max-width:780px;margin:0 auto;text-align:center}
+.hero.wrap h1{font-size:clamp(28px,3vw,42px);line-height:1.12;letter-spacing:-.025em;margin:0 0 10px;overflow-wrap:normal}
+.hero.wrap p{font-size:clamp(13px,1.25vw,16px);line-height:1.45;margin:0 0 12px}
+.hero.wrap .hero-actions{justify-content:center}
+@media(max-width:720px){
+ .hero.wrap{height:550px;margin:7px 0 20px}
+ .hero.wrap .hero-slide{background-size:100% auto;background-position:center top;background-repeat:no-repeat;background-color:#101715;align-items:flex-end;justify-content:flex-start;padding:0 16px 46px}
+ .hero.wrap .hero-slide:before{background:linear-gradient(180deg,rgba(5,10,9,0) 32%,rgba(5,10,9,.12) 49%,rgba(5,10,9,.94) 70%,#080d0b 100%)}
+ .hero.wrap .hero-copy{width:100%;max-width:520px;margin:0;padding:0;text-align:left}
+ .hero.wrap h1{font-size:clamp(23px,6vw,28px);line-height:1.14;letter-spacing:-.035em;margin:0 0 9px}
+ .hero.wrap p{font-size:13px;line-height:1.5;margin:0 0 12px}
+ .hero.wrap .hero-actions{justify-content:flex-start;gap:8px}
+ .hero.wrap .hero-action{min-height:42px;padding:0 13px;font-size:12px}
+ .hero.wrap .dots{bottom:12px}
+}
+
 </style>
 <link rel="stylesheet" href="/assets/order-flow.css?v=20260724-3"></head>
 <body>
