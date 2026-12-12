@@ -275,9 +275,8 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
  .hero.wrap .hero-actions{justify-content:flex-start;gap:6px}
  .hero.wrap .hero-action{min-height:32px;padding:0 9px;font-size:10px}
  .hero.wrap .dots{bottom:6px}
- .carousel-row.popular{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory;padding-bottom:4px}
- .carousel-row.popular::-webkit-scrollbar{display:none}
- .carousel-row.popular .card{flex:0 0 82%;min-width:82%;scroll-snap-align:start}
+ .carousel-row.popular{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;overflow:visible;scroll-snap-type:none;padding-bottom:0}
+ .carousel-row.popular .card{flex:initial;min-width:0;scroll-snap-align:none}
 }
 </style>
 <link rel="stylesheet" href="/assets/order-flow.css?v=20260724-3"></head>
