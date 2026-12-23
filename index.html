@@ -280,7 +280,7 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
 }
 </style>
 <link rel="stylesheet" href="/assets/order-flow.css?v=20260724-3"><link rel="stylesheet" href="/assets/studio.css?v=2">
-<link rel="stylesheet" href="/assets/court.css?v=1"><link rel="stylesheet" href="/assets/shop.css?v=1"><link rel="stylesheet" href="/assets/edit.css?v=3"></head>
+<link rel="stylesheet" href="/assets/court.css?v=1"><link rel="stylesheet" href="/assets/shop.css?v=1"><link rel="stylesheet" href="/assets/edit.css?v=4"></head>
 <body>
 <noscript><main class="wrap section"><h1>축구·배구 유니폼 제작·단체 팀복 | TEAMSPIRIT-kr</h1><p>TEAMSPIRIT-kr은 축구·배구 유니폼, 단체 팀복과 트레이닝복을 원하는 디자인으로 맞춤 제작합니다.</p><p>상품과 주문 안내를 보려면 브라우저에서 JavaScript를 활성화해 주세요.</p></main></noscript>
 <div id="app"><main class="seo-intro"><h1>축구·배구 유니폼 제작·단체 팀복 | TEAMSPIRIT-kr</h1><p>축구·배구 유니폼, 단체 팀복과 트레이닝복을 원하는 디자인으로 맞춤 제작합니다. 디자인·컬러·폰트 상담부터 주문까지 카카오톡으로 간편하게 문의하세요.</p></main></div>
@@ -305,22 +305,21 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
   let heroIndex=0;
   let kitTimer=null;
   let kitIndex=0;
-  const featuredKits=["football","badminton","volleyball"];
-
-  const bannerImages=()=>["/assets/courtday-football.webp","/assets/courtday-badminton.webp","/assets/courtday-volleyball.webp"];
+  const studioSlides=[["store","TEAMWEAR","우리 팀을 위한 유니폼","팀스피릿 로고와 유니폼을 전시한 쇼룸 콘셉트 이미지","/collections/all-products/","전체 상품 보기"],["jerseys","DETAILS","컬러와 디테일로 고르는 팀웨어","네이비 배색과 레드 파이핑이 있는 아이보리 유니폼","/collections/all-products/","컬렉션 보기"],["custom","CUSTOM","팀 컬러부터 등번호까지","등번호 10번 유니폼과 원단 색상 견본","/pages/custom-uniform-order/","제작 가이드 보기"]];
+  const bannerImages=()=>studioSlides.map(([image])=>"/assets/studio-"+image+".webp");
 function showHeroSlide(index){
     const images=bannerImages(),photo=document.getElementById('featurePhoto');
     if(!photo)return;
     heroIndex=(index+images.length)%images.length;
-    const name=featuredKits[heroIndex];
+    const [,title,subtitle,alt,link,cta]=studioSlides[heroIndex];
     photo.src=images[heroIndex];
-    photo.alt=name+' TEAMSPIRIT';
-    document.getElementById('featureLink').href='/collections/'+name+'/';
-    photo.parentElement.dataset.sport=name;
-    document.querySelector('.edition').textContent='0'+(heroIndex+1)+'   /   '+name.toUpperCase()+' COLLECTION';
-    document.querySelector('.campaign h2').textContent=['우리 팀만의 축구 유니폼','코트에서 돋보이는 배드민턴 웨어','팀 컬러를 담은 배구 유니폼'][heroIndex];
-    document.querySelector('.campaign h1').textContent=['TEAM PLAY','COURT CLUB','MATCH DAY'][heroIndex];
-    document.querySelector('.campaign-actions a').href='/collections/'+name+'/';
+    photo.alt=alt;
+    document.getElementById('featureLink').href=link;
+    document.querySelector('.campaign h2').textContent=subtitle;
+    document.querySelector('.campaign h1').textContent=title;
+    const action=document.querySelector('.campaign-actions a');
+    action.href=link;
+    action.firstChild.textContent=cta+' ';
     document.getElementById('featureCount').textContent='0'+(heroIndex+1)+' / 0'+images.length;
   }
   window.showHeroSlide=showHeroSlide;
@@ -466,14 +465,13 @@ function showHeroSlide(index){
     <main><section class="campaign" aria-label="팀웨어 컬렉션">
       <div class="campaign-copy">
         <span class="edition">TEAMSPIRIT &nbsp; / &nbsp; COLLECTION</span>
-        <h1>TEAM PLAY</h1>
-        <h2>우리 팀만의 맞춤 유니폼</h2>
-        <p>팀 로고부터 이름과 등번호까지, 원하는 디자인으로 제작하세요.</p>
-        <div class="campaign-actions"><a href="/collections/football/">컬렉션 보기 <span>↗</span></a><button type="button" onclick="openContactChoice('디자인 요청하기')">디자인 상담</button></div>
-        <div class="match-tools"><span class="match-brand">TEAMSPIRIT</span><div class="feature-controls"><button aria-label="이전 상품" onclick="advanceFeature(-1)">←</button><span id="featureCount" aria-live="polite"></span><button aria-label="다음 상품" onclick="advanceFeature(1)">→</button></div></div>
+        <h1>TEAMWEAR</h1>
+        <h2>우리 팀을 위한 유니폼</h2>
+        <div class="campaign-actions"><a href="/collections/all-products/">컬렉션 보기 <span>↗</span></a><button type="button" onclick="openContactChoice('디자인 요청하기')">디자인 상담</button></div>
+        <div class="match-tools"><span class="match-brand">TEAMSPIRIT</span><div class="feature-controls"><button aria-label="이전 배너" onclick="advanceFeature(-1)">←</button><span id="featureCount" aria-live="polite"></span><button aria-label="다음 배너" onclick="advanceFeature(1)">→</button></div></div>
       </div>
       <div class="campaign-art">
-        <a id="featureLink" href="/collections/football/"><img id="featurePhoto" fetchpriority="high" width="1672" height="941" alt="TEAMSPIRIT FOOTBALL" src="${banners[0]}"><strong id="featureLabel"></strong></a>
+        <a id="featureLink" href="/collections/all-products/"><img id="featurePhoto" fetchpriority="high" width="1672" height="941" alt="TEAMSPIRIT" src="${banners[0]}"><strong id="featureLabel"></strong></a>
 
       </div>
     </section>
