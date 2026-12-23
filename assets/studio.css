@@ -46,8 +46,6 @@ body .kit-track{transition:transform .42s cubic-bezier(.2,.7,.2,1)}
  body .hero-slide{min-height:275px!important}
  body .hero-copy{left:16px!important;bottom:38px!important}
  body .hero-copy h1{font-size:22px!important}
- body .floating-tools{position:fixed!important;inset:auto 50% calc(10px + env(safe-area-inset-bottom)) auto!important;display:flex!important;flex-direction:row!important;transform:translateX(50%)!important;gap:12px!important;padding:7px 12px!important;border:1px solid var(--line);border-radius:40px;background:white;box-shadow:0 5px 22px #10203226}
- body .floating-tool{width:42px!important;height:42px!important;border-radius:50%!important;box-shadow:none!important}
  body .footer{padding-bottom:95px!important}
  body .product-grid,body .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 12px!important}
  body .section-head{align-items:start!important;flex-direction:column!important;gap:0!important}
@@ -59,9 +57,8 @@ body .kit-track{transition:transform .42s cubic-bezier(.2,.7,.2,1)}
  body .card .pic img.main{opacity:1!important}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-/* Controls stay in the document flow so that they never obscure order buttons. */
-html body .floating-tools{display:flex!important;position:static!important;transform:none!important;flex-direction:row!important;justify-content:center!important;gap:20px!important;margin:8px auto 24px!important;width:fit-content!important;box-shadow:none!important;backdrop-filter:none!important;border:none!important}
-html body .floating-tool{width:42px!important;height:42px!important;box-shadow:none!important;border-radius:50%!important}
+.order-shortcut{display:flex;align-items:center;justify-content:center;gap:8px;width:fit-content;margin:12px auto 24px;font-size:14px;font-weight:700;color:var(--sea);text-decoration:none;min-height:44px}
+.order-shortcut svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.7;fill:none}
 html body .wrap.hero{padding:0!important;overflow:hidden!important}
 html body .hero .hero-slide{width:100%!important;margin:0!important;border-radius:18px!important}
 html body .chips{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;max-width:100%;padding-bottom:6px}
