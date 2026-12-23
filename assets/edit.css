@@ -1,0 +1,89 @@
+/* Korean storefront: collection and product layout */
+:root{--club:#102656;--action:#184bb7;--electric:#deff60}
+html body .campaign{height:clamp(410px,38vw,625px);background:var(--club)}
+html body .campaign .campaign-art{background:#0a193b}
+html body .campaign #featurePhoto{left:auto;right:0;width:62%;object-position:center 43%}
+html body .campaign #featureLink:after{background:linear-gradient(90deg,#091938 0%,#091938 36%,#091938c0 43%,transparent 63%),linear-gradient(0deg,#03081958,transparent 42%)}
+html body .campaign .campaign-copy{padding:0 6%;justify-content:center;max-width:55%}
+html body .campaign .edition{color:var(--electric);letter-spacing:.15em}
+html body .campaign .edition:before{background:var(--electric);width:26px;height:3px}
+html body .campaign h1{font-size:clamp(74px,8.5vw,148px)!important;line-height:.94!important;margin:16px 0 20px}
+html body .campaign-actions a{background:var(--electric);color:#0a193b;font-weight:800;border-radius:6px}
+html body .campaign-actions button{border-radius:6px}
+html body .campaign .feature-controls{bottom:6%;right:6%}
+.spotlight{display:flex;align-items:center;gap:12px;position:absolute;left:55%;bottom:6%;background:#fffffff5;color:#071938;padding:7px 15px 7px 7px;border-radius:10px;text-decoration:none;box-shadow:0 6px 20px #0002}
+.spotlight img{object-fit:cover;border-radius:5px}
+.spotlight span{font-size:10px;letter-spacing:.12em;font-weight:bold}
+.spotlight strong{display:block;font-size:14px;letter-spacing:0;margin-top:4px;max-width:15vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.spotlight b{font-size:19px}
+html body .wrap.section.picks{width:88%!important;max-width:1500px!important;margin:42px auto!important}
+html body .collection-bar h2{color:#091938}
+.collection-bar a{color:var(--action);text-decoration:none}
+body .pick-tabs,html body .chips{gap:8px;padding-bottom:23px!important}
+html body .pick-tabs button,html body .chips .chip{background:#f1f4f8;color:#304363;padding:10px 19px!important}
+html body .pick-tabs button[aria-pressed=true],html body .chips .chip.active{background:var(--club)!important;color:white!important}
+html body .product-grid,html body .picks-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:30px 20px!important}
+html body .product-grid .product-card[hidden]{display:none!important}
+html body :is(.picks-grid .card,.product-grid .product-card){background:white!important;position:relative;display:flex!important;flex-direction:column}
+html body .picks-grid .card .pic,html body .product-grid .product-card a>img{display:block;width:100%!important;height:auto!important;aspect-ratio:1;border-radius:13px!important;object-fit:contain!important;background:#f4f5f7;box-shadow:0 0 0 1px #121d3410}
+html body .picks-grid .card .pic img{object-fit:contain}
+html body .picks-grid .card .name,html body .product-grid .product-card h2{display:block!important;white-space:normal!important;color:#142342;font-size:14px!important;line-height:1.45!important;margin:13px 0 7px!important;text-decoration:none;letter-spacing:-.02em;min-height:0!important;overflow-wrap:anywhere}
+html body .product-grid .product-card>a{display:flex;flex-direction:column;flex:1;text-decoration:none}
+html body .picks-grid .card .price,html body .product-grid .card-pricing{margin:auto 0 0!important;padding-right:45px;min-height:38px;display:flex!important;align-items:center;flex-wrap:wrap}
+html body .picks-grid .card .price .sale{display:none!important}
+html body :is(.product-grid,.picks-grid) .current-price{font-size:17px!important;font-weight:800!important;color:#111a30!important}
+html body :is(.product-grid .product-card,.picks-grid .card) .ts-order-button{position:absolute;right:0;bottom:0;min-height:38px!important;width:38px!important;height:38px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#edf2ff!important;color:var(--club)!important;font-size:0!important}
+html body :is(.product-grid,.picks-grid) .ts-order-button:before{content:"";display:block;margin:auto;width:20px;height:20px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M4 7h16l1 14H3L4 7ZM8 8V6a4 4 0 0 1 8 0v2M12 11v7M8.5 14.5h7'/%3E%3C/svg%3E") center/contain no-repeat}
+html body :is(.product-grid .product-card,.picks-grid .card) .ts-order-button:hover{background:var(--action)!important;color:white!important}
+.finder{display:flex;align-items:center;gap:14px;margin:4px 0 24px;font-size:13px;color:var(--club)}
+.finder label{display:flex;align-items:center;gap:12px;font-size:0;flex:1;max-width:380px}
+.finder input{width:100%;min-width:0;padding:12px 16px;font-size:15px;border:1px solid #d5dce7;border-radius:8px;color:#142342;background:#f9fafd}
+.finder button{cursor:pointer;border:0;background:none;text-decoration:underline}
+html body .page-heading{margin:15px 0 20px}
+html body .page-heading h1{color:var(--club)}
+html body .product-info{border-top-color:var(--action)!important;border-radius:14px!important}
+html body .product-gallery-main{border-radius:15px!important}
+html body .service-strip>*{background:#f0f4fc;border-color:#dce3ed;color:var(--club)}
+html body .service-strip>*:hover{background:var(--club);color:#fff}
+html body .guide-block,html body .footer{background:#081733!important;border-color:var(--action)!important}
+html body .teamkits{background:#f6f8fb}
+.directory{max-width:1280px;margin:auto;padding:36px 5%}
+.directory h1{font:800 clamp(48px,6vw,96px)/1 CourtDisplay,sans-serif;margin:0 0 28px;color:var(--club)}
+.directory section{margin:24px 0;padding:22px;background:#f4f7fb;border-radius:14px}
+.directory nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:4px 18px}
+.directory a{display:block;color:var(--club);padding:10px 0;font-size:14px;line-height:1.45;text-decoration:none}
+.directory a:hover{text-decoration:underline}
+.directory summary{cursor:pointer;font-weight:800;padding:14px 0}
+.directory details{border-bottom:1px solid #dbe2ed}
+@media(max-width:1050px){
+ html body .product-grid,html body .picks-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .spotlight{left:47%}
+}
+@media(max-width:760px){
+ html body .campaign{height:345px}
+ html body .campaign #featurePhoto{width:100%;object-position:center}
+ html body .campaign #featureLink:after{background:linear-gradient(90deg,#060f29cd,transparent 100%),linear-gradient(0deg,#060f296b,transparent 70%)}
+ html body .campaign .campaign-copy{max-width:100%;padding:0 18px 54px}
+ html body .campaign h1{font-size:clamp(50px,14vw,82px)!important;margin:13px 0}
+ html body .campaign .edition{font-size:9px}
+ .spotlight{bottom:16px;left:18px;background:transparent;box-shadow:none;color:white;padding:0;gap:7px}
+ .spotlight img{width:36px;height:36px}
+ .spotlight span{font-size:8px}
+ .spotlight strong{font-size:11px;max-width:26vw}
+ .spotlight b{font-size:13px}
+ body .campaign .feature-controls,html body .campaign .feature-controls{right:12px;bottom:14px;font-size:10px}
+ html body .wrap.section.picks{width:calc(100% - 32px)!important;margin:26px auto!important}
+ html body .product-grid,html body .picks-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 12px!important}
+ html body .pick-tabs button,html body .chips .chip{padding:9px 15px!important}
+ html body .picks-grid .card .name,html body .product-grid .product-card h2{font-size:12px!important;margin:10px 0 4px!important}
+ html body :is(.product-grid,.picks-grid) .current-price{font-size:14px!important}
+ .finder{gap:8px;flex-wrap:wrap}
+ .finder input{font-size:16px}
+ .finder label{min-width:155px;gap:0}
+}
+@media(max-width:370px){.spotlight b{display:none}html body .campaign .feature-controls{gap:3px}}
+
+html body main .page-heading{margin:8px 0 14px!important;padding:0!important}
+html body main .chips{margin:0 0 10px!important;padding:0 0 8px!important}
+@media(max-width:760px){.collection-bar{padding-right:38px}}
+@media(max-width:360px){.collection-bar h2{font-size:24px!important}}
