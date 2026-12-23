@@ -1,7 +1,7 @@
 @font-face{font-family:CourtDisplay;src:url(/assets/about/barlow-condensed-800.woff2) format("woff2");font-weight:800;font-display:swap}
 html body{background:#fff;color:#111}
 html body header :is(.brand,.full-brand){font:italic 1000 clamp(19px,1.88vw,28px)/1 "Arial Black","Helvetica Neue",Arial,sans-serif!important;color:#0b1834!important;letter-spacing:-.055em!important;text-decoration:none;-webkit-text-stroke:.025em}
-html body header :is(.brand,.full-brand):before,.foot-brand-title:before{content:"";display:inline-block;vertical-align:middle;flex:none;width:1.52em;height:1.32em;background:#1743a6!important;mask:url(/assets/theme-mark.svg) center/contain no-repeat;transform:none!important}
+html body header :is(.brand,.full-brand):before,.foot-brand-title:before{content:"";display:inline-block;vertical-align:middle;flex:none;width:1.45em;height:1.45em;background:url(/assets/teamspirit-logo-parallel.png) center/contain no-repeat!important;mask:none!important;-webkit-mask:none!important;transform:none!important}
 body .top-track{font-size:11px!important}
 html body .head .util{display:none!important}
 html body .head .nav{min-height:66px}
@@ -37,7 +37,7 @@ html body .page-heading h1{font-style:normal}
 html body .product-gallery-main img{object-fit:contain}
 .shop-dock,.search-toggle{display:none}
 html body .ts-order-head{position:relative!important;width:100%!important;max-width:none!important;margin:0!important;justify-content:space-between!important}
-body .footer .foot h3:first-child:has(+.foot-links):before,body .full-footer-inner>div:first-child:before,#tsOrderTitle:before{content:"";display:inline-block;width:1.35em;height:1.2em;margin-right:8px;vertical-align:middle;background:currentColor;mask:url(/assets/theme-mark.svg) center/contain no-repeat}
+body .footer .foot h3:first-child:has(+.foot-links):before,body .full-footer-inner>div:first-child:before,#tsOrderTitle:before{content:"";display:inline-block;width:1em;height:1em;margin-right:8px;vertical-align:middle;background:url(/assets/teamspirit-logo-parallel.png) center/contain no-repeat}
 html body .head .util{display:none!important}
 body .campaign .feature-controls{right:max(86px,7vw)}
 html body .shop-dock{left:0;width:100%}

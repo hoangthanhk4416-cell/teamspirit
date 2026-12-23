@@ -5,7 +5,7 @@ body .head,body>header,body .page-head,body .full-head{background:white!importan
 html body .top,body>.notice,body .article-top{background:#111!important;color:#fff!important;font-size:12px;letter-spacing:.02em}
 body .util,body .full-util{color:#555;font-size:11px}
 html body :is(.brand,.full-brand){display:inline-flex!important;align-items:center;gap:.36em;font:italic 1000 clamp(19px,2vw,32px)/1 Arial,sans-serif!important;letter-spacing:-.075em!important;color:#101012!important;white-space:nowrap}
-:is(.brand,.full-brand):before,.edition:before{content:"";display:inline-block;width:.78em;height:.73em;background:linear-gradient(90deg,var(--red) 40%,transparent 40% 58%,var(--red) 58%);transform:skewX(-22deg)}
+:is(.brand,.full-brand):before{content:"";display:inline-block;flex:0 0 1.45em;width:1.45em;height:1.45em;background:url(/assets/teamspirit-logo-parallel.png) center/contain no-repeat;transform:none}.edition:before{content:"";display:inline-block;width:.78em;height:.73em;background:linear-gradient(90deg,var(--red) 40%,transparent 40% 58%,var(--red) 58%);transform:skewX(-22deg)}
 body .site-search input{background:transparent!important}
 html body .head .site-search{border-radius:4px!important;background:#f5f5f5}
 body .campaign h1{letter-spacing:-.052em!important;-webkit-text-stroke:.012em}
