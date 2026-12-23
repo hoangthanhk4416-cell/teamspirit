@@ -280,7 +280,7 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
 }
 </style>
 <link rel="stylesheet" href="/assets/order-flow.css?v=20260724-3"><link rel="stylesheet" href="/assets/studio.css?v=2">
-<link rel="stylesheet" href="/assets/court.css?v=1"><link rel="stylesheet" href="/assets/shop.css?v=1"><link rel="stylesheet" href="/assets/edit.css?v=2"></head>
+<link rel="stylesheet" href="/assets/court.css?v=1"><link rel="stylesheet" href="/assets/shop.css?v=1"><link rel="stylesheet" href="/assets/edit.css?v=3"></head>
 <body>
 <noscript><main class="wrap section"><h1>축구·배구 유니폼 제작·단체 팀복 | TEAMSPIRIT-kr</h1><p>TEAMSPIRIT-kr은 축구·배구 유니폼, 단체 팀복과 트레이닝복을 원하는 디자인으로 맞춤 제작합니다.</p><p>상품과 주문 안내를 보려면 브라우저에서 JavaScript를 활성화해 주세요.</p></main></noscript>
 <div id="app"><main class="seo-intro"><h1>축구·배구 유니폼 제작·단체 팀복 | TEAMSPIRIT-kr</h1><p>축구·배구 유니폼, 단체 팀복과 트레이닝복을 원하는 디자인으로 맞춤 제작합니다. 디자인·컬러·폰트 상담부터 주문까지 카카오톡으로 간편하게 문의하세요.</p></main></div>
@@ -306,8 +306,8 @@ html[data-theme="night"] .shortcut{color:#fff}html[data-theme="night"] .shortcut
   let kitTimer=null;
   let kitIndex=0;
   const featuredKits=["football","badminton","volleyball"];
-  const featureProducts=["teamspirit-jp33","teamspirit-bd-01-cream-court","volleyball-aurora"];
-  const bannerImages=()=>["/assets/rally-football.webp","/assets/rally-badminton.webp","/assets/rally-volleyball.webp"];
+
+  const bannerImages=()=>["/assets/courtday-football.webp","/assets/courtday-badminton.webp","/assets/courtday-volleyball.webp"];
 function showHeroSlide(index){
     const images=bannerImages(),photo=document.getElementById('featurePhoto');
     if(!photo)return;
@@ -316,11 +316,7 @@ function showHeroSlide(index){
     photo.src=images[heroIndex];
     photo.alt=name+' TEAMSPIRIT';
     document.getElementById('featureLink').href='/collections/'+name+'/';
-    const product=productBy(featureProducts[heroIndex]);
-    const spot=document.querySelector('.spotlight');
-    spot.href='/products/'+product.id+'/';
-    spot.querySelector('img').src=product.image;
-    spot.querySelector('strong').textContent=product.name.replace(/^TEAMSPIRIT /,'');
+    photo.parentElement.dataset.sport=name;
     document.querySelector('.edition').textContent='0'+(heroIndex+1)+'   /   '+name.toUpperCase()+' COLLECTION';
     document.querySelector('.campaign h2').textContent=['우리 팀만의 축구 유니폼','코트에서 돋보이는 배드민턴 웨어','팀 컬러를 담은 배구 유니폼'][heroIndex];
     document.querySelector('.campaign h1').textContent=['TEAM PLAY','COURT CLUB','MATCH DAY'][heroIndex];
@@ -474,10 +470,10 @@ function showHeroSlide(index){
         <h2>우리 팀만의 맞춤 유니폼</h2>
         <p>팀 로고부터 이름과 등번호까지, 원하는 디자인으로 제작하세요.</p>
         <div class="campaign-actions"><a href="/collections/football/">컬렉션 보기 <span>↗</span></a><button type="button" onclick="openContactChoice('디자인 요청하기')">디자인 상담</button></div>
-        <div class="match-tools"><a class="spotlight" href="/products/teamspirit-jp33/"><img width="52" height="52" alt=""><span>SHOP THE LOOK<strong></strong></span><b>↗</b></a><div class="feature-controls"><button aria-label="이전 상품" onclick="advanceFeature(-1)">←</button><span id="featureCount" aria-live="polite"></span><button aria-label="다음 상품" onclick="advanceFeature(1)">→</button></div></div>
+        <div class="match-tools"><span class="match-brand">TEAMSPIRIT</span><div class="feature-controls"><button aria-label="이전 상품" onclick="advanceFeature(-1)">←</button><span id="featureCount" aria-live="polite"></span><button aria-label="다음 상품" onclick="advanceFeature(1)">→</button></div></div>
       </div>
       <div class="campaign-art">
-        <a id="featureLink" href="/collections/football/"><img id="featurePhoto" fetchpriority="high" width="1672" height="941" alt="TEAMSPIRIT JP33" src="${banners[0]}"><strong id="featureLabel"></strong></a>
+        <a id="featureLink" href="/collections/football/"><img id="featurePhoto" fetchpriority="high" width="1672" height="941" alt="TEAMSPIRIT FOOTBALL" src="${banners[0]}"><strong id="featureLabel"></strong></a>
 
       </div>
     </section>

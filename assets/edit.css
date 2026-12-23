@@ -119,3 +119,8 @@ html body .campaign .match-tools .feature-controls,.campaign .match-tools .spotl
 }
 @media(max-width:370px){.match-tools .spotlight img{display:none}}
 html body .match-tools .feature-controls button:is(:hover,:focus-visible){background:white;color:#091938}
+.match-brand{font:italic 900 14px Arial,sans-serif;letter-spacing:.02em}
+#featureLink[data-sport]::before{content:"";position:absolute;z-index:1;pointer-events:none;background:url(/assets/kit-mark.svg) center/contain no-repeat;aspect-ratio:1;opacity:.91;left:48.3%;top:24%;width:2.35%;transform:rotate(7deg)}
+#featureLink[data-sport=badminton]::before{left:51.6%;top:33%;width:2%;transform:rotate(21deg);opacity:.8}
+#featureLink[data-sport=volleyball]::before{left:24.6%;top:35.1%;width:2%;transform:rotate(-13deg);opacity:.79}
+@media(max-width:370px){.match-brand{font-size:11px}}
