@@ -6,12 +6,6 @@
     <image:image>
       <image:loc>https://teamspirit.co.kr/uploads/476804414_932919975671523_6340794057752496948_n-1.webp</image:loc>
     </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/about/</loc>
@@ -44,57 +38,18 @@
   <url>
     <loc>https://teamspirit.co.kr/collections/all-products/</loc>
     <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr12-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/collections/custom/</loc>
     <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr12-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/collections/football/</loc>
     <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr12-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/collections/halfzip/</loc>
     <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr12-cover-v2.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr17-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/collections/paddedvest/</loc>
@@ -167,34 +122,6 @@
   <url>
     <loc>https://teamspirit.co.kr/privacy/</loc>
     <lastmod>2026-07-25</lastmod>
-  </url>
-  <url>
-    <loc>https://teamspirit.co.kr/products/teamspirit-kr02/</loc>
-    <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr02-cover-v2.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://teamspirit.co.kr/products/teamspirit-kr07/</loc>
-    <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr07-cover-v2.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://teamspirit.co.kr/products/teamspirit-kr12/</loc>
-    <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr12-cover-v2.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://teamspirit.co.kr/products/teamspirit-kr17/</loc>
-    <lastmod>2026-07-25</lastmod>
-    <image:image>
-      <image:loc>https://teamspirit.co.kr/uploads/teamspirit-kr-products/teamspirit-kr17-cover-v2.svg</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://teamspirit.co.kr/returns/</loc>
