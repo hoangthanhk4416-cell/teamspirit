@@ -87,3 +87,35 @@ html body main .page-heading{margin:8px 0 14px!important;padding:0!important}
 html body main .chips{margin:0 0 10px!important;padding:0 0 8px!important}
 @media(max-width:760px){.collection-bar{padding-right:38px}}
 @media(max-width:360px){.collection-bar h2{font-size:24px!important}}
+
+/* Keep the full campaign frame visible at every viewport width. */
+html body main .campaign{display:grid;grid-template-columns:40% 60%;height:auto;background:#091938}
+html body main .campaign .campaign-copy{position:relative;max-width:none;padding:2vw 2vw 2vw 4vw;min-width:0}
+html body main .campaign h1{font-size:7vw!important;margin:1vw 0;letter-spacing:-.025em!important}
+html body main .campaign .campaign-art{position:relative;height:auto;align-self:center;aspect-ratio:1672/941;width:100%;background:none}
+html body main .campaign #featurePhoto{width:100%;height:100%;object-fit:contain;transform:none;object-position:center}
+html body main .campaign #featureLink:after{display:none}
+.match-tools{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:2vw;padding-top:1vw;border-top:1px solid #ffffff30;gap:8px}
+html body .campaign .match-tools .feature-controls,.campaign .match-tools .spotlight{position:static;flex-shrink:0}
+.campaign .match-tools .spotlight{padding:0;background:none;box-shadow:none;color:white;gap:9px}
+.match-tools .spotlight img{height:40px;width:40px}
+.match-tools .spotlight strong{font-size:12px;max-width:13vw;white-space:normal}
+@media(max-width:1150px){
+ html body main .campaign .campaign-copy{padding:2vw}
+ .campaign .match-tools .spotlight b,.campaign p{display:none}
+ .campaign .campaign-actions{margin-top:14px}
+ .campaign .feature-controls button{width:32px;height:32px}
+ .campaign .campaign-actions>*{padding:0 14px;gap:8px;height:40px}
+}
+@media(max-width:900px){
+ html body main .campaign{display:flex;flex-direction:column-reverse}
+ html body main .campaign .campaign-copy{width:100%;padding:18px 56px 16px 18px}
+ html body main .campaign h1{font-size:clamp(40px,12vw,70px)!important;margin:8px 0}
+ .match-tools{margin-top:14px;padding-top:10px}
+ .match-tools .spotlight strong{max-width:30vw;font-size:11px}
+ .campaign .match-tools .spotlight{gap:6px;min-width:0;flex-shrink:1}
+ .campaign .match-tools .feature-controls{gap:4px;font-size:10px}
+ .campaign .campaign-actions{margin-top:12px}
+}
+@media(max-width:370px){.match-tools .spotlight img{display:none}}
+html body .match-tools .feature-controls button:is(:hover,:focus-visible){background:white;color:#091938}
